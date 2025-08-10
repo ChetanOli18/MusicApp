@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color> <!-- Pure black color -->
+    <color name="white">#FFFFFF</color> <!-- Pure white color -->
+    <color name="player_background">#212121</color> <!-- Dark background for player -->
+    <color name="red">#FF0000</color> <!-- Standard red color -->
+    <color name="purple_200">#8971BC</color> <!-- Light purple shade -->
+</resources>
